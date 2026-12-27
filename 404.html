@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>找不到页面 · LiuyiLab</title>
+<style>
+body{font:17px/1.7 system-ui,sans-serif;background:#f6f8fc;color:#142840;margin:14vh auto;padding:0 24px;max-width:38rem}
+a{color:#3849bd}small{font-weight:650;letter-spacing:.08em}h1{font-size:2rem}
+</style>
+<main>
+<small>LiuyiLab · 404</small>
+<h1>找不到这个页面</h1>
+<p><a href="/">返回软件作品集</a></p>
+</main>
+<script>
+if (/^\/glimmer(?:\/(?:index\.html)?)?$/i.test(location.pathname)) {
+  document.title = "卷中灯 reflantern · 项目已更名";
+  document.querySelector("main").innerHTML = '<h1>卷中灯 reflantern</h1><a href="/reflantern/">前往新版主页</a>';
+  location.replace("/reflantern/" + location.search + location.hash);
+}
+</script>
+</html>
